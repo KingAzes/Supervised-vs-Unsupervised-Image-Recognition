@@ -1,1 +1,5 @@
 # Folder
+tmp/
+.cahce/
+data/raw
+data/segmented
